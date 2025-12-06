@@ -1,0 +1,249 @@
+{
+    "kamar": [
+        {
+            "id": 1,
+            "tipe": "standard",
+            "nomor": "101",
+            "harga": 350000,
+            "status": "Tersedia"
+        },
+        {
+            "id": 2,
+            "tipe": "standard",
+            "nomor": "102",
+            "harga": 350000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 3,
+            "tipe": "standard",
+            "nomor": "103",
+            "harga": 350000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 4,
+            "tipe": "standard",
+            "nomor": "104",
+            "harga": 350000,
+            "status": "Tersedia"
+        },
+        {
+            "id": 5,
+            "tipe": "deluxe",
+            "nomor": "201",
+            "harga": 500000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 6,
+            "tipe": "deluxe",
+            "nomor": "202",
+            "harga": 500000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 7,
+            "tipe": "deluxe",
+            "nomor": "203",
+            "harga": 500000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 8,
+            "tipe": "deluxe",
+            "nomor": "204",
+            "harga": 500000,
+            "status": "Tersedia"
+        },
+        {
+            "id": 9,
+            "tipe": "suite",
+            "nomor": "301",
+            "harga": 800000,
+            "status": "Tersedia"
+        },
+        {
+            "id": 10,
+            "tipe": "suite",
+            "nomor": "302",
+            "harga": 800000,
+            "status": "Tidak Tersedia"
+        },
+        {
+            "id": 11,
+            "tipe": "suite",
+            "nomor": "303",
+            "harga": 800000,
+            "status": "Tersedia"
+        },
+        {
+            "id": 12,
+            "tipe": "suite",
+            "nomor": "304",
+            "harga": 800000,
+            "status": "Tersedia"
+        }
+    ],
+    "fasilitas_kamar": {
+        "standard": [
+            "AC",
+            "WiFi",
+            "TV",
+            "Kamar Mandi Dalam"
+        ],
+        "deluxe": [
+            "AC",
+            "WiFi",
+            "TV",
+            "Mini Bar"
+        ],
+        "suite": [
+            "AC",
+            "WiFi",
+            "TV",
+            "Bathtub",
+            "Living Room"
+        ]
+    },
+    "users": [
+        {
+            "username": "admin",
+            "password": "admin",
+            "nik": "",
+            "wa": "",
+            "alamat": "",
+            "role": "admin"
+        },
+        {
+            "username": "tofa",
+            "password": "1234",
+            "nik": "1234567891234567",
+            "wa": "081999925324",
+            "alamat": "dusun morsaba desa dumajah kec. tanah merah kab.bangkalan jawa timur ",
+            "role": "tamu"
+        },
+        {
+            "username": "saad",
+            "password": "1234",
+            "nik": "9876543211234567",
+            "wa": "081999925324",
+            "alamat": "jl.sudirman, kec. sedan, kab. semarang, prov. jawa tengah\n",
+            "role": "tamu"
+        }
+    ],
+    "kupon": {
+         "promo10": 10,
+        "diskon20": 20,
+        "promo5": 5,
+        "bigsale": 40,
+        "weekend": 15
+    },
+    "reservasi_list": [
+        {
+            "kode": "RV002",
+            "username": "tofa",
+            "kamar_nomor": "202",
+            "tipe": "deluxe",
+            "checkin": "04-12-2025",
+            "checkout": "06-12-2025",
+            "lama": 2,
+            "total": 1000000,
+            "metode": "Transfer",
+            "diskon": 0,
+            "potongan": 0,
+            "tanggal": "04-12-2025 14:17",
+            "status_reservasi": "Aktif"
+        },
+        {
+            "kode": "RV003",
+            "username": "tofa",
+            "kamar_nomor": "203",
+            "tipe": "deluxe",
+            "checkin": "04-12-2025",
+            "checkout": "10-12-2025",
+            "lama": 5,
+            "total": 2000000.0,
+            "metode": "Transfer",
+            "diskon": 20,
+            "potongan": 500000.0,
+            "tanggal": "04-12-2025 14:42",
+            "status_reservasi": "Aktif"
+        },
+        {
+            "kode": "RV004",
+            "username": "tofa",
+            "kamar_nomor": "302",
+            "tipe": "suite",
+            "checkin": "04-12-2025",
+            "checkout": "08-12-2025",
+            "lama": 4,
+            "total": 2880000.0,
+            "metode": "QRIS",
+            "diskon": 10,
+            "potongan": 320000.0,
+            "tanggal": "04-12-2025 14:59",
+            "status_reservasi": "Aktif"
+        },
+        {
+            "kode": "RV005",
+            "username": "saad",
+            "kamar_nomor": "102",
+            "tipe": "standard",
+            "checkin": "04-12-2025",
+            "checkout": "06-12-2025",
+            "lama": 2,
+            "total": 570000.0,
+            "metode": "Tunai",
+            "diskon": 5,
+            "potongan": 30000.0,
+            "tanggal": "04-12-2025 20:18",
+            "status_reservasi": "Aktif"
+        },
+        {
+            "kode": "RV006",
+            "username": "tofa",
+            "kamar_nomor": "103",
+            "tipe": "standard",
+            "checkin": "05-12-2025",
+            "checkout": "06-12-2025",
+            "lama": 1,
+            "total": 350000,
+            "metode": "QRIS",
+            "diskon": 0,
+            "potongan": 0,
+            "tanggal": "04-12-2025 22:02",
+            "status_reservasi": "Aktif"
+        },
+        {
+            "kode": "RV007",
+            "username": "tofa",
+            "kamar_nomor": "204",
+            "tipe": "deluxe",
+            "checkin": "04-12-2025",
+            "checkout": "05-12-2025",
+            "lama": 1,
+            "total": 500000,
+            "metode": "Tunai",
+            "diskon": 0,
+            "potongan": 0,
+            "tanggal": "04-12-2025 22:50",
+            "status_reservasi": "Selesai"
+        },
+        {
+            "kode": "RV007",
+            "username": "saad",
+            "kamar_nomor": "101",
+            "tipe": "standard",
+            "checkin": "06-12-2025",
+            "checkout": "07-12-2025",
+            "lama": 1,
+            "total": 350000,
+            "metode": "Tunai",
+            "diskon": 0,
+            "potongan": 0,
+            "tanggal": "06-12-2025 10:12",
+            "status_reservasi": "Aktif"
+        }
+    ]
+}
